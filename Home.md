@@ -4,5 +4,4 @@ PN.py packet is working as standalone.
 Import __future__ and six for possibly use Py2.7, but all is tested only in python 3.6+ (Spider)
 Other imports are for optionally use different floating-point types or for tests (doctest).
 
-Some configuration parameters can be changed in Jupyter notebook 
-- just after importing PolyNumConf its const can be changed efficiently before loading any other PNlib files.
+Some configuration parameters can be changed in Jupyter notebook - just after importing PolyNumConf its const can be changed efficiently before loading any other PNlib files.
